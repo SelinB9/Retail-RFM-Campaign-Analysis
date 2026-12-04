@@ -6,6 +6,18 @@ Projede karmaşık DAX formülleri yerine **SQL-First (Veritabanı Odaklı)** bi
 
 ---
 
+## 📸 Dashboard Ekran Görüntüleri
+
+### 1. RFM Segmentasyonu & Kampanya ROI Analizi
+![RFM Segmentasyonu ve Kampanya Analizi](docs/dashboard_page1_rfm.png)
+
+### 2. Detaylı Müşteri, Ürün Kategorisi & Kanal Analizi
+![Detaylı Müşteri ve Kanal Analizi](docs/dashboard_page2_detail.png)
+
+### 3. Etkileşimli Yönetici Özeti Pop-up Görünümü
+![Yönetici Özeti Pop-up](docs/dashboard_insights_popup.png)
+
+
 ## 📁 Veri Seti ve Dönem Bilgisi
 
 * **Veri Seti Kaynağı:** [Kaggle — Customer Personality Analysis](https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis) (`marketing_campaign_raw`)
@@ -48,15 +60,3 @@ Projede karmaşık DAX formülleri yerine **SQL-First (Veritabanı Odaklı)** bi
 * **Microsoft SQL Server** (Veri temizleme kontrolleri, analitik görünümler / `VIEW`)
 * **Microsoft Power BI Desktop** (Veri görselleştirme, Bookmarks, Selection Pane, etkileşimli tasarım)
 
----
-
-## 📸 Dashboard Ekran Görüntüleri
-
-### 1. RFM Segmentasyonu & Kampanya ROI Analizi
-![RFM Segmentasyonu ve Kampanya Analizi](docs/dashboard_page1_rfm.png)
-
-### 2. Detaylı Müşteri, Ürün Kategorisi & Kanal Analizi
-![Detaylı Müşteri ve Kanal Analizi](docs/dashboard_page2_detail.png)
-
-### 3. Etkileşimli Yönetici Özeti Pop-up Görünümü
-![Yönetici Özeti Pop-up](docs/dashboard_insights_popup.png)
