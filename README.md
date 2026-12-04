@@ -1,5 +1,9 @@
 # 📊 Perakende Müşteri Analitiği, RFM Segmentasyonu & Kampanya ROI Dashboard
-
+> [!IMPORTANT]
+[![Dashboard Görsellerini Gör](https://img.shields.io/badge/📊_Dashboard_Görselleri-Aşağıda-D32F2F?style=for-the-badge)](#-dashboard-ekran-görüntüleri)
+[![Power BI Dosyasını İncele](https://img.shields.io/badge/📂_Power_BI_(.pbix)-İncele-F2C811?style=for-the-badge)](powerbi/Retail_Customer_Analytics.pbix)
+[![Analiz Raporunu Oku (PDF)](https://img.shields.io/badge/📄_Analiz_Raporu_(PDF)-İncele-1976D2?style=for-the-badge)](docs/ANALIZ_RAPORU.pdf)
+> 
 Bu proje, perakende sektöründeki müşteri demografisini, ürün kategorisi harcamalarını, alışveriş kanalı tercihlerini ve pazarlama kampanyalarının yatırım getirisini (ROI) uçtan uca analiz etmek amacıyla geliştirilmiş bir **SQL Server & Power BI** iş zekası çalışmasıdır.
 
 Projede karmaşık DAX formülleri yerine **SQL-First (Veritabanı Odaklı)** bir yaklaşım benimsenmiş; tüm veri kontrolleri, RFM segmentasyonu, kampanya ROI hesaplamaları ve temel KPI metrikleri **Microsoft SQL Server (`RetailAnalyticsDB`)** üzerinde oluşturulan görünümler (`VIEW`) aracılığıyla hazırlanarak **Power BI** arayüzüne doğrudan görselleştirmeye hazır şekilde aktarılmıştır.
